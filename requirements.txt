@@ -1,0 +1,17 @@
+torch
+torchvision
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+pillow
+tqdm
+psutil
+thop
+datasets
+onnx
+onnxscript
+onnxruntime
+jupyter
